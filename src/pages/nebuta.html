@@ -1,0 +1,87 @@
+<section class="hero small">
+  <span class="lantern a" aria-hidden="true"></span><span class="lantern b" aria-hidden="true"></span>
+  <div class="wrap">
+    <p class="eyebrow">{{nb.eyebrow}}</p>
+    <h1>{{nb.h1}}</h1>
+    <p class="lead">{{nb.lead}}</p>
+    <div class="btn-row">
+      <a class="btn" href="#join">{{nb.btn1}}</a>
+      <a class="btn ghost" href="#why">{{nb.btn2}}</a>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="about">
+  <div class="wrap">
+    <h2 class="sec-title">{{nb.about.title}}</h2>
+    <p class="sec-sub">{{nb.about.sub}}</p>
+    <div class="grid c2 center">
+      <div>
+        <p>{{nb.about.p1}}</p>
+        <p>{{nb.about.p2}}</p>
+      </div>
+      <!-- 写真を用意したら、下の div を <img src="{{@assets}}/images/nebuta-01.jpg" alt="..."> に置き換える -->
+      <div class="ph">【写真枠】ねぶた / Nebuta photo / ภาพเนบุตะ<br><small>src/assets/images/nebuta-01.jpg</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="why">
+  <div class="wrap">
+    <h2 class="sec-title">{{nb.why.title}}</h2>
+    <p class="sec-sub">{{nb.why.sub}}</p>
+    <div class="grid c3">
+      <div class="card"><h3>{{nb.why.c1.h}}</h3><p>{{nb.why.c1.p}}</p></div>
+      <div class="card"><h3>{{nb.why.c2.h}}</h3><p>{{nb.why.c2.p}}</p></div>
+      <div class="card"><h3>{{nb.why.c3.h}}</h3><p>{{nb.why.c3.p}}</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="roadmap">
+  <div class="wrap">
+    <h2 class="sec-title">{{nb.road.title}}</h2>
+    <p class="sec-sub">{{nb.road.sub}}</p>
+    <p class="muted">{{nb.road.note}}</p>
+    <ol class="steps">
+      <li><span class="when">{{nb.r1.when}}</span><h3>{{nb.r1.h}}</h3><p>{{nb.r1.p}}</p></li>
+      <li><span class="when">{{nb.r2.when}}</span><h3>{{nb.r2.h}}</h3><p>{{nb.r2.p}}</p></li>
+      <li><span class="when">{{nb.r3.when}}</span><h3>{{nb.r3.h}}</h3><p>{{nb.r3.p}}</p></li>
+      <li><span class="when">{{nb.r4.when}}</span><h3>{{nb.r4.h}}</h3><p>{{nb.r4.p}}</p></li>
+    </ol>
+    <p class="mt">{{nb.target}}</p>
+  </div>
+</section>
+
+<section class="block alt" id="join">
+  <div class="wrap">
+    <h2 class="sec-title">{{nb.join.title}}</h2>
+    <p class="sec-sub">{{nb.join.sub}}</p>
+    <div class="grid c3">
+      <div class="card act"><h3>{{nb.join.sp.h}}</h3><p>{{nb.join.sp.p}}</p>{{@form:sponsor}}</div>
+      <div class="card act"><h3>{{nb.join.vo.h}}</h3><p>{{nb.join.vo.p}}</p>{{@form:volunteer}}</div>
+      <div class="card act"><h3>{{nb.join.sh.h}}</h3><p>{{nb.join.sh.p}}</p><a class="btn ghost-dark" href="mailto:{{@email}}?subject=Nebuta%20Project">{{nb.join.sh.btn}}</a></div>
+    </div>
+    <p class="muted mt">{{nb.join.formnote}} <a href="{{@privacy}}">{{foot.privacy}}</a></p>
+  </div>
+</section>
+
+<section class="block" id="news">
+  <div class="wrap">
+    <h2 class="sec-title">{{nb.news.title}}</h2>
+    <p class="sec-sub">{{nb.news.sub}}</p>
+    <div class="news" data-news="nebuta" data-limit="12"><p class="muted">{{news.loading}}</p></div>
+  </div>
+</section>
+
+<section class="block alt" id="org">
+  <div class="wrap">
+    <h2 class="sec-title">{{nb.org.title}}</h2>
+    <p class="sec-sub">&nbsp;</p>
+    <dl class="info">
+      <dt>{{nb.org.name}}</dt><dd>{{nb.org.nameval}}</dd>
+      <dt>{{nb.org.rep}}</dt><dd>{{nb.org.repval}}</dd>
+      <dt>{{nb.org.contact}}</dt><dd><a href="mailto:{{@email}}">{{@email}}</a></dd>
+    </dl>
+  </div>
+</section>

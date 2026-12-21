@@ -1,0 +1,57 @@
+<section class="hero">
+  <span class="lantern a" aria-hidden="true"></span><span class="lantern b" aria-hidden="true"></span>
+  <div class="wrap">
+    <p class="eyebrow">{{home.eyebrow}}</p>
+    <h1>{{home.h1}}</h1>
+    <p class="lead">{{home.lead}}</p>
+    <div class="btn-row">
+      <a class="btn" href="{{@nebuta}}">{{home.btn1}}</a>
+      <a class="btn ghost" href="#contact">{{home.btn2}}</a>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="about">
+  <div class="wrap">
+    <h2 class="sec-title">{{about.title}}</h2>
+    <p class="sec-sub">{{about.sub}}</p>
+    <p class="narrow">{{about.body}}</p>
+    <div class="grid c3 mt">
+      <div class="card"><h3>{{about.c1.h}}</h3><p>{{about.c1.p}}</p></div>
+      <div class="card"><h3>{{about.c2.h}}</h3><p>{{about.c2.p}}</p></div>
+      <div class="card"><h3>{{about.c3.h}}</h3><p>{{about.c3.p}}</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h3>{{banner.h}}</h3>
+        <p>{{banner.p}}</p>
+      </div>
+      <a class="btn" href="{{@nebuta}}">{{banner.btn}}</a>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="news">
+  <div class="wrap">
+    <h2 class="sec-title">{{news.title}}</h2>
+    <p class="sec-sub">{{news.sub}}</p>
+    <div class="news" data-news="kenjinkai" data-limit="8"><p class="muted">{{news.loading}}</p></div>
+  </div>
+</section>
+
+<section class="block alt" id="contact">
+  <div class="wrap">
+    <h2 class="sec-title">{{contact.title}}</h2>
+    <p class="sec-sub">{{contact.sub}}</p>
+    <p>{{contact.note}}</p>
+    <dl class="info">
+      <dt>{{contact.mail}}</dt><dd><a href="mailto:{{@email}}">{{@email}}</a></dd>
+    </dl>
+    <p class="mt"><a class="btn" href="mailto:{{@email}}">{{contact.mailbtn}}</a></p>
+  </div>
+</section>

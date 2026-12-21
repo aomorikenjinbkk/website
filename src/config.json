@@ -1,0 +1,10 @@
+{
+  "siteUrl": "https://aomori.japan-mook.com",
+  "customDomain": "aomori.japan-mook.com",
+  "email": "aomorikenjinbkk@gmail.com",
+  "newsCsvUrl": "",
+  "forms": {
+    "sponsor":   { "ja": "", "th": "", "en": "" },
+    "volunteer": { "ja": "", "th": "", "en": "" }
+  }
+}
