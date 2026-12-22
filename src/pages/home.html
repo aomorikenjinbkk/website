@@ -1,15 +1,19 @@
 <section class="hero">
-  <span class="lantern a" aria-hidden="true"></span><span class="lantern b" aria-hidden="true"></span>
   <div class="wrap">
-    <div class="hero-copy"><p class="eyebrow">{{home.eyebrow}}</p>
-    <h1>{{home.h1}}</h1>
-    <p class="lead">{{home.lead}}</p>
-    <div class="btn-row">
-      <a class="btn" href="{{@nebuta}}">{{home.btn1}}</a>
-      <a class="btn ghost" href="#contact">{{home.btn2}}</a>
+    <div class="hero-copy">
+      <p class="eyebrow">{{home.eyebrow}}</p>
+      <h1>{{home.h1}}</h1>
+      <p class="lead">{{home.lead}}</p>
+      <div class="btn-row">
+        <a class="btn" href="{{@nebuta}}">{{home.btn1}}</a>
+        <a class="btn ghost" href="#contact">{{home.btn2}}</a>
+      </div>
     </div>
-  </div>
-  <div class="apple-print" aria-hidden="true"><span class="print-top">青　森</span><i class="apple"><b></b></i><span class="print-bottom">AOMORI × BANGKOK</span></div>
+    <div class="hero-art" aria-hidden="true">
+      <img class="k k1" src="{{@assets}}/images/kingyo.svg" alt="">
+      <img class="k k2" src="{{@assets}}/images/kingyo.svg" alt="">
+      <img class="k k3" src="{{@assets}}/images/kingyo.svg" alt="">
+    </div>
   </div>
 </section>
 
@@ -19,16 +23,16 @@
     <p class="sec-sub">{{about.sub}}</p>
     <p class="narrow">{{about.body}}</p>
     <div class="grid c3 mt">
-      <div class="card"><h3>{{about.c1.h}}</h3><p>{{about.c1.p}}</p></div>
-      <div class="card"><h3>{{about.c2.h}}</h3><p>{{about.c2.p}}</p></div>
-      <div class="card"><h3>{{about.c3.h}}</h3><p>{{about.c3.p}}</p></div>
+      <div class="card"><span class="ico ico-apple" aria-hidden="true"></span><h3>{{about.c1.h}}</h3><p>{{about.c1.p}}</p></div>
+      <div class="card"><span class="ico ico-iwaki" aria-hidden="true"></span><h3>{{about.c2.h}}</h3><p>{{about.c2.p}}</p></div>
+      <div class="card"><span class="ico ico-kogin" aria-hidden="true"></span><h3>{{about.c3.h}}</h3><p>{{about.c3.p}}</p></div>
     </div>
   </div>
 </section>
 
 <section class="block alt">
   <div class="wrap">
-    <div class="cta">
+    <div class="cta"><img class="cta-k" src="{{@assets}}/images/kingyo.svg" alt="" aria-hidden="true">
       <div>
         <h3>{{banner.h}}</h3>
         <p>{{banner.p}}</p>

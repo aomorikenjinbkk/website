@@ -1,12 +1,18 @@
 <section class="hero small">
-  <span class="lantern a" aria-hidden="true"></span><span class="lantern b" aria-hidden="true"></span>
   <div class="wrap">
-    <p class="eyebrow">{{nb.eyebrow}}</p>
-    <h1>{{nb.h1}}</h1>
-    <p class="lead">{{nb.lead}}</p>
-    <div class="btn-row">
-      <a class="btn" href="#join">{{nb.btn1}}</a>
-      <a class="btn ghost" href="#why">{{nb.btn2}}</a>
+    <div class="hero-copy">
+      <p class="eyebrow">{{nb.eyebrow}}</p>
+      <h1>{{nb.h1}}</h1>
+      <p class="lead">{{nb.lead}}</p>
+      <div class="btn-row">
+        <a class="btn" href="#join">{{nb.btn1}}</a>
+        <a class="btn ghost" href="#why">{{nb.btn2}}</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <img class="k k1" src="{{@assets}}/images/kingyo.svg" alt="">
+      <img class="k k2" src="{{@assets}}/images/kingyo.svg" alt="">
+      <img class="k k3" src="{{@assets}}/images/kingyo.svg" alt="">
     </div>
   </div>
 </section>
@@ -31,9 +37,9 @@
     <h2 class="sec-title">{{nb.why.title}}</h2>
     <p class="sec-sub">{{nb.why.sub}}</p>
     <div class="grid c3">
-      <div class="card"><h3>{{nb.why.c1.h}}</h3><p>{{nb.why.c1.p}}</p></div>
-      <div class="card"><h3>{{nb.why.c2.h}}</h3><p>{{nb.why.c2.p}}</p></div>
-      <div class="card"><h3>{{nb.why.c3.h}}</h3><p>{{nb.why.c3.p}}</p></div>
+      <div class="card"><span class="ico ico-iwaki" aria-hidden="true"></span><h3>{{nb.why.c1.h}}</h3><p>{{nb.why.c1.p}}</p></div>
+      <div class="card"><span class="ico ico-kogin" aria-hidden="true"></span><h3>{{nb.why.c2.h}}</h3><p>{{nb.why.c2.p}}</p></div>
+      <div class="card"><span class="ico ico-chochin" aria-hidden="true"></span><h3>{{nb.why.c3.h}}</h3><p>{{nb.why.c3.p}}</p></div>
     </div>
   </div>
 </section>
@@ -58,9 +64,9 @@
     <h2 class="sec-title">{{nb.join.title}}</h2>
     <p class="sec-sub">{{nb.join.sub}}</p>
     <div class="grid c3">
-      <div class="card act"><h3>{{nb.join.sp.h}}</h3><p>{{nb.join.sp.p}}</p>{{@form:sponsor}}</div>
-      <div class="card act"><h3>{{nb.join.vo.h}}</h3><p>{{nb.join.vo.p}}</p>{{@form:volunteer}}</div>
-      <div class="card act"><h3>{{nb.join.sh.h}}</h3><p>{{nb.join.sh.p}}</p><a class="btn ghost-dark" href="mailto:{{@email}}?subject=Nebuta%20Project">{{nb.join.sh.btn}}</a></div>
+      <div class="card act"><span class="ico ico-chochin" aria-hidden="true"></span><h3>{{nb.join.sp.h}}</h3><p>{{nb.join.sp.p}}</p>{{@form:sponsor}}</div>
+      <div class="card act"><span class="ico ico-kingyo" aria-hidden="true"></span><h3>{{nb.join.vo.h}}</h3><p>{{nb.join.vo.p}}</p>{{@form:volunteer}}</div>
+      <div class="card act"><span class="ico ico-apple" aria-hidden="true"></span><h3>{{nb.join.sh.h}}</h3><p>{{nb.join.sh.p}}</p><a class="btn ghost-dark" href="mailto:{{@email}}?subject=Nebuta%20Project">{{nb.join.sh.btn}}</a></div>
     </div>
     <p class="muted mt">{{nb.join.formnote}} <a href="{{@privacy}}">{{foot.privacy}}</a></p>
   </div>

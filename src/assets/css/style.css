@@ -135,32 +135,90 @@ footer .wrap{display:flex;gap:8px 24px;flex-wrap:wrap;justify-content:space-betw
   .news article .body,.news article img,.news article a.more{grid-column:1}
 }
 
-/* Aomori festival print */
-:root{--ink:#192e37;--ink-2:#274651;--red:#ae3429;--amber:#f1c78c;--paper:#faf6eb;--text:#253438;--muted:#626962;--line:#d9d2c2;--radius:5px;--max:1180px}
-.site-header{background:var(--paper);color:var(--ink);border-bottom:1px solid var(--line);backdrop-filter:none}
-.site-header .wrap{padding-block:10px}
-.brand,.nav a,.lang a{color:var(--ink)}
-.brand .mark{width:23px;height:23px;background:#b5362d;border-radius:48% 48% 44% 44%;box-shadow:none;position:relative}
-.brand .mark:before,.apple b:before{content:"";position:absolute;background:#526447;width:48%;height:27%;border-radius:100% 0;top:-20%;left:49%;transform:rotate(-12deg)}
-.nav a:hover,.nav a[aria-current="page"]{color:var(--red)}
-.lang a{border-color:var(--line)}.lang a[aria-current="true"]{color:white;background:var(--ink);border-color:var(--ink)}
-.hero{background:var(--ink);border-bottom:6px solid #caa774}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:7%;align-items:center;padding:60px 24px}
-.hero.small .wrap{display:block}.lantern{display:none}
-.hero h1,.sec-title,.cta h3{font-family:"Hiragino Mincho ProN","Yu Mincho",Georgia,serif}
-.hero h1{font-size:clamp(2.5rem,4.8vw,4.8rem);line-height:1.25;letter-spacing:-.035em}
-.hero .eyebrow,.sec-sub{font:700 .74rem/1.6 system-ui,sans-serif;letter-spacing:.18em}
-.hero .eyebrow{margin-bottom:24px}.hero p.lead{line-height:1.95;color:#edece3}
-.btn{border-radius:4px;padding:10px 19px}.btn.ghost{border-color:#afbbb6}
-.apple-print{isolation:isolate;position:relative;overflow:hidden;aspect-ratio:1.12;background:#e9c891;border:7px solid #efdab4;outline:1px solid #bfaa88;outline-offset:5px;color:var(--ink);display:grid;place-items:center}
-.apple-print:before{content:"";position:absolute;inset:50% -15% -40%;background:repeating-radial-gradient(ellipse at bottom,#213d44 0 7px,#e4c28a 8px 10px,#213d44 11px 18px);transform:rotate(-8deg)}
-.apple{width:49%;aspect-ratio:1.08;background:repeating-linear-gradient(96deg,transparent 0 7px,#ffffff0c 8px 9px),#b9382b;border-radius:47% 48% 42% 44% / 41% 41% 62% 64%;position:relative;transform:rotate(-9deg);box-shadow:inset -1.1em -.4em 0 #a42f24}
-.apple b:before{width:37%;height:18%;top:-14%;left:48%;background:#344d40}
-.print-top,.print-bottom{position:absolute;left:5%;font-weight:800}.print-top{top:3%;font-family:serif}.print-bottom{bottom:3%;color:#fff3da;background:var(--ink);padding:2px 8px;font:700 .68rem/1.6 monospace;letter-spacing:.16em}
-.sec-title{font-size:clamp(1.8rem,3vw,2.6rem);padding:0;line-height:1.4}.sec-title:before{display:none}.sec-sub{padding:0;color:var(--red);margin-top:5px}
-.card{background:#fffcf5;border-top:3px solid #ad503a;padding:26px}.card:nth-child(3n + 2){border-top-color:#78816a}.card:nth-child(3n){border-top-color:#c19450}
-.cta{background:var(--ink);border-left:7px solid #c5975f}.cta h3{font-size:1.65rem}
-section[id]{scroll-margin-top:100px}
-@media(max-width:860px){.site-header{position:relative}.hero .wrap{gap:5%}.site-header .wrap{gap:8px 20px}.nav{order:3;width:100%;padding-bottom:3px}.grid.c2{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}}
-@media(max-width:680px){.hero .wrap{grid-template-columns:1fr;gap:32px;padding:38px 20px}.apple-print{aspect-ratio:2;max-width:100%}.apple{width:32%}.hero h1{font-size:clamp(2.3rem,9vw,3.4rem)}section.block{padding:44px 0}.nav{gap:6px 13px}.nav a{font-size:.82rem}.cta{padding:24px}.site-header .wrap{justify-content:space-between}.grid.c3{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* ===== 青森の意匠 =====
+   こぎん刺し（帯・見出し飾り）、金魚ねぶた、祭り提灯、雪の岩木山、りんご */
+
+/* ヘッダーのりんご */
+.brand .mark{background:url(../images/apple.svg) center/contain no-repeat;border-radius:0;box-shadow:none;filter:drop-shadow(0 0 8px rgba(246,166,35,.75))}
+
+/* ヒーロー: 星空、提灯の列、岩木山、こぎんの帯 */
+.hero{background:
+    url(../images/chochin-row.svg) left top/180px 76px repeat-x,
+    radial-gradient(1.5px 1.5px at 12% 38%,#fff 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 31% 22%,#ffe9b8 50%,transparent 51%),
+    radial-gradient(1px 1px at 47% 44%,#fff 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 58% 27%,#fff 50%,transparent 51%),
+    radial-gradient(1px 1px at 72% 52%,#ffe9b8 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 93% 40%,#fff 50%,transparent 51%),
+    radial-gradient(ellipse at 20% 110%,rgba(215,38,61,.6),transparent 55%),
+    radial-gradient(ellipse at 85% 0%,rgba(246,166,35,.3),transparent 50%),
+    linear-gradient(180deg,var(--ink),var(--ink-2))}
+.hero::before{content:"";position:absolute;left:0;right:0;bottom:34px;height:170px;background:url(../images/mountains.svg) center bottom/cover no-repeat;opacity:.95}
+.hero::after{content:"";position:relative;z-index:1;display:block;height:34px;background:url(../images/kogin.svg) center/24px 24px repeat-x,#0e1230;border-block:1px solid #c9a36a}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:4%;align-items:center;padding:128px 20px 150px}
+.hero.small .wrap{padding:112px 20px 120px}
+.hero h1{text-shadow:0 2px 24px rgba(20,25,58,.7)}
+.hero p.lead{text-shadow:0 1px 12px rgba(20,25,58,.9)}
+.hero-art{position:relative;height:330px}
+.hero.small .hero-art{height:270px}
+.hero-art .k{position:absolute;transform-origin:48% 0;animation:sway 5s ease-in-out infinite;filter:drop-shadow(0 0 26px rgba(246,166,35,.8))}
+.hero-art .k1{width:56%;left:20%;top:0}
+.hero-art .k2{width:30%;right:0;top:34%;animation-delay:-1.7s;animation-duration:6s}
+.hero-art .k3{width:24%;left:0;top:46%;animation-delay:-3.1s;animation-duration:4.4s}
+@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@media (prefers-reduced-motion:reduce){.hero-art .k{animation:none}}
+
+/* 見出し: こぎんの菱を添える */
+.sec-sub{display:flex;align-items:center;gap:12px;letter-spacing:.14em;font-size:.82rem}
+.sec-sub::after{content:"";flex:0 0 96px;height:12px;background:url(../images/kogin-red.svg) left center/12px 12px repeat-x}
+section.block{position:relative}
+section.block.alt::before{content:"";position:absolute;right:0;top:0;width:min(38%,420px);height:120px;background:url(../images/kogin-faint.svg) 0 0/24px 24px;-webkit-mask-image:linear-gradient(225deg,#000,transparent 70%);mask-image:linear-gradient(225deg,#000,transparent 70%);pointer-events:none}
+section.block .wrap{position:relative}
+
+/* カード: 上辺の灯りと絵柄 */
+.card{position:relative;overflow:hidden;box-shadow:0 6px 18px rgba(20,25,58,.06);transition:transform .2s,box-shadow .2s}
+.card::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--amber),var(--red))}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(20,25,58,.12)}
+.ico{display:block;width:52px;height:52px;border-radius:50%;margin-bottom:14px;background:center/30px 30px no-repeat,linear-gradient(135deg,var(--amber),var(--red));box-shadow:0 0 0 5px rgba(246,166,35,.16),0 6px 14px rgba(215,38,61,.25)}
+.ico-apple{background-image:url(../images/ico-apple.svg),linear-gradient(135deg,var(--amber),var(--red))}
+.ico-iwaki{background-image:url(../images/ico-iwaki.svg),linear-gradient(135deg,var(--amber),var(--red))}
+.ico-kogin{background-image:url(../images/ico-kogin.svg),linear-gradient(135deg,var(--amber),var(--red))}
+.ico-chochin{background-image:url(../images/ico-chochin.svg),linear-gradient(135deg,var(--amber),var(--red))}
+.ico-kingyo{background-image:url(../images/ico-kingyo.svg),linear-gradient(135deg,var(--amber),var(--red))}
+.card.act .ico{margin-bottom:0}
+
+/* ロードマップ: 番号を線でつなぐ */
+.steps li{box-shadow:0 4px 14px rgba(20,25,58,.05)}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:38px;top:58px;bottom:-18px;width:2px;background:linear-gradient(var(--red),var(--amber));opacity:.55}
+.steps li::before{box-shadow:0 0 0 4px rgba(246,166,35,.18)}
+
+/* ねぶた誘致バナー */
+.cta{position:relative;overflow:hidden;padding:40px 40px 40px 150px;border:1px solid #c9a36a;
+  background:radial-gradient(ellipse at 0% 120%,rgba(215,38,61,.55),transparent 55%),linear-gradient(90deg,rgba(20,25,58,.97) 58%,rgba(20,25,58,.8)),url(../images/kogin.svg) 0 0/24px 24px,linear-gradient(135deg,var(--ink),var(--ink-2))}
+.cta>*{position:relative}
+.cta .cta-k{position:absolute;left:22px;top:-6px;width:110px;filter:drop-shadow(0 0 18px rgba(246,166,35,.8))}
+.cta h3{text-shadow:0 1px 10px rgba(20,25,58,.9)}
+.cta p{text-shadow:0 1px 8px rgba(20,25,58,.9)}
+
+/* お知らせ */
+.news article{transition:background .2s}
+.news article:hover{background:rgba(246,166,35,.07)}
+.news article time::before{content:"";display:inline-block;width:8px;height:8px;margin-right:8px;background:var(--red);transform:rotate(45deg) translateY(-1px)}
+
+/* フッター: こぎんの帯と、雪の岩木山 */
+footer{position:relative;padding:0 0 34px;background:linear-gradient(180deg,var(--ink-2),var(--ink))}
+footer::before{content:"";display:block;height:34px;background:url(../images/kogin.svg) center/24px 24px repeat-x,#0e1230;border-block:1px solid #c9a36a}
+footer::after{content:"";display:block;position:absolute;left:0;right:0;top:36px;height:130px;background:url(../images/mountains.svg) center bottom/cover no-repeat;opacity:.9}
+footer .wrap{position:relative;z-index:1;padding-top:150px}
+footer .wrap::before{content:"";position:absolute;left:20px;right:20px;top:130px;border-top:1px solid rgba(201,163,106,.5)}
+
+section[id]{scroll-margin-top:84px}
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr;gap:10px;padding:104px 20px 130px}
+  .hero.small .wrap{padding:100px 20px 120px}
+  .hero-art,.hero.small .hero-art{height:190px;max-width:420px;width:100%;margin:0 auto}
+  .hero-art .k1{width:38%;left:31%}.hero-art .k2{width:22%;top:30%}.hero-art .k3{width:18%;top:40%}
+  .hero::before{height:120px}
+  .cta{padding:110px 24px 28px}
+  .cta .cta-k{left:24px;width:92px}
+}

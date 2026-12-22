@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="76" viewBox="0 0 180 76">
+  <defs>
+    <radialGradient id="r" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#ffd27a"/><stop offset=".5" stop-color="#f0563a"/><stop offset="1" stop-color="#c81f36"/></radialGradient>
+    <radialGradient id="y" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#fff3c4"/><stop offset="1" stop-color="#f6a623"/></radialGradient>
+  </defs>
+  <path d="M0 6Q90 30 180 6" fill="none" stroke="#c9a36a" stroke-width="1.5"/>
+  <g stroke="#14193a" stroke-width="1.2">
+    <path d="M90 18v6M30 12.5v4M150 12.5v4" stroke="#c9a36a"/>
+    <rect x="83" y="24" width="14" height="4" rx="1" fill="#14193a"/>
+    <ellipse cx="90" cy="46" rx="15" ry="18" fill="url(#r)"/>
+    <path d="M76 40h28M75 46h30M76 52h28" stroke="#fff3da" stroke-opacity=".55"/>
+    <rect x="84" y="63" width="12" height="3.5" rx="1" fill="#14193a"/>
+    <path d="M90 66.5v7" stroke="#f6a623" stroke-width="2"/>
+    <g>
+      <rect x="26" y="16.5" width="8" height="3" rx="1" fill="#14193a"/><ellipse cx="30" cy="30" rx="8" ry="10.5" fill="url(#y)"/><rect x="26.5" y="40" width="7" height="2.5" rx="1" fill="#14193a"/>
+      <rect x="146" y="16.5" width="8" height="3" rx="1" fill="#14193a"/><ellipse cx="150" cy="30" rx="8" ry="10.5" fill="url(#y)"/><rect x="146.500" y="40" width="7" height="2.5" rx="1" fill="#14193a"/>
+    </g>
+  </g>
+</svg>
