@@ -222,3 +222,6 @@ section[id]{scroll-margin-top:84px}
   .cta{padding:110px 24px 28px}
   .cta .cta-k{left:24px;width:92px}
 }
+
+/* 県人会の合言葉 */
+.motto{margin:34px auto 0;max-width:720px;text-align:center;font-weight:700;font-size:1.15rem;color:var(--ink);padding:18px 30px;border-block:1px solid var(--line);background:url(../images/kogin-red.svg) left center/12px 12px no-repeat,url(../images/kogin-red.svg) right center/12px 12px no-repeat}
