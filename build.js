@@ -75,6 +75,9 @@ ${LANGS.map(l => `<link rel="alternate" hreflang="${l}" href="${url(l)}">`).join
 <meta property="og:description" content="${attr(t[page.desc])}">
 <meta property="og:url" content="${url(lang)}">
 <meta property="og:site_name" content="${attr(t["site.name"])}">
+<link rel="icon" href="${root}assets/images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="${root}assets/images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="${root}assets/images/apple-touch-icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+Thai:wght@400;700&display=swap">
 <link rel="stylesheet" href="${root}assets/css/style.css">
 </head>
@@ -133,6 +136,9 @@ fs.writeFileSync(path.join(OUT, "index.html"), `<!doctype html>
 <meta name="description" content="${attr(dict.ja["home.desc"])}">
 <link rel="canonical" href="${cfg.siteUrl}/ja/">
 <script>(function(){var l=(navigator.language||"ja").slice(0,2).toLowerCase();location.replace((l==="th"||l==="en"?l:"ja")+"/"+location.hash);})();</script>
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
