@@ -153,10 +153,10 @@ footer .wrap{display:flex;gap:8px 24px;flex-wrap:wrap;justify-content:space-betw
     radial-gradient(ellipse at 20% 110%,rgba(215,38,61,.6),transparent 55%),
     radial-gradient(ellipse at 85% 0%,rgba(246,166,35,.3),transparent 50%),
     linear-gradient(180deg,var(--ink),var(--ink-2))}
-.hero::before{content:"";position:absolute;left:0;right:0;bottom:34px;height:170px;background:url(../images/mountains.svg) center bottom/cover no-repeat;opacity:.95}
+.hero::before{content:"";position:absolute;left:0;right:0;bottom:34px;height:max(170px,12.6vw);background:url(../images/mountains.svg) center bottom/cover no-repeat;opacity:.95}
 .hero::after{content:"";position:relative;z-index:1;display:block;height:34px;background:url(../images/kogin.svg) center/24px 24px repeat-x,#0e1230;border-block:1px solid #c9a36a}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:4%;align-items:center;padding:128px 20px 150px}
-.hero.small .wrap{padding:112px 20px 120px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:4%;align-items:center;padding:128px 20px max(150px,11.5vw)}
+.hero.small .wrap{padding:112px 20px max(120px,11.5vw)}
 .hero h1{text-shadow:0 2px 24px rgba(20,25,58,.7)}
 .hero p.lead{text-shadow:0 1px 12px rgba(20,25,58,.9)}
 .hero-art{position:relative;height:330px}
@@ -207,9 +207,9 @@ section.block .wrap{position:relative}
 /* フッター: こぎんの帯と、雪の八甲田連峰 */
 footer{position:relative;padding:0 0 34px;background:linear-gradient(180deg,var(--ink-2),var(--ink))}
 footer::before{content:"";display:block;height:34px;background:url(../images/kogin.svg) center/24px 24px repeat-x,#0e1230;border-block:1px solid #c9a36a}
-footer::after{content:"";display:block;position:absolute;left:0;right:0;top:36px;height:130px;background:url(../images/mountains.svg) center bottom/cover no-repeat;opacity:.9}
-footer .wrap{position:relative;z-index:1;padding-top:150px}
-footer .wrap::before{content:"";position:absolute;left:20px;right:20px;top:130px;border-top:1px solid rgba(201,163,106,.5)}
+footer::after{content:"";display:block;position:absolute;left:0;right:0;top:36px;height:max(130px,12.6vw);background:url(../images/mountains.svg) center bottom/cover no-repeat;opacity:.9}
+footer .wrap{position:relative;z-index:1;padding-top:calc(max(130px,12.6vw) + 20px)}
+footer .wrap::before{content:"";position:absolute;left:20px;right:20px;top:max(130px,12.6vw);border-top:1px solid rgba(201,163,106,.5)}
 
 section[id]{scroll-margin-top:84px}
 @media (max-width:860px){
