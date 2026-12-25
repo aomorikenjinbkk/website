@@ -1,6 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="180" viewBox="0 0 1440 180" preserveAspectRatio="xMidYMax slice">
-  <path d="M0 180V118C90 96 150 92 210 106 270 76 340 72 410 98 480 86 540 104 620 118 760 130 900 122 1010 104 1080 84 1150 80 1220 100 1290 90 1360 100 1440 112V180z" fill="#2a3470"/>
-  <path d="M380 180C520 170 650 110 718 58l14-11 12 6 16-19 16 11 14-6 14 16c70 54 196 112 322 125z" fill="#0e1230"/>
-  <path d="M718 58l14-11 12 6 16-19 16 11 14-6 14 16c12 9 25 18 39 27l-15-4-10 11-13-12-11 9-12-13-13 12-10-11-13 10-12-9-15 8-12-2c11-7 21-14 31-21z" fill="#f3e7cf"/>
-  <path d="M0 180v-16c200-10 500-6 720-8 300-2 520 6 720 2v22z" fill="#0a0d24"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="180" viewBox="0 0 1440 180" preserveAspectRatio="xMidYMax slice">
+  <!-- 八甲田連峰（雪）、樹氷、十和田湖、乙女の像 -->
+  <defs>
+    <path id="range" d="M0 180V128C60 120 110 96 170 92 230 96 270 118 330 112 380 100 420 70 470 66 520 68 560 92 610 84 650 70 680 44 720 42 760 44 790 66 830 74 870 64 900 52 940 54 990 58 1030 92 1090 100 1140 92 1180 76 1230 78 1290 82 1350 112 1440 122V180z"/>
+    <clipPath id="rc"><use xlink:href="#range" href="#range"/></clipPath>
+    <!-- 樹氷（スノーモンスター）。原点は足元の中央 -->
+    <g id="j">
+      <path d="M-17 0c-4-8-2-17 4-21-6-5-5-14 2-17-4-6-1-12 4-14 0-7 3-12 8-16 2 6 6 9 7 15 5 3 7 10 3 15 7 4 8 13 2 18 6 5 7 13 3 20z" fill="#f4f6fd"/>
+      <path d="M8-53c2 6 6 9 7 15 5 3 7 10 3 15 7 4 8 13 2 18 6 5 7 13 3 20H9c3-8 2-15-3-20 5-5 5-12 0-17 3-5 2-10-2-14 2-6 3-11 4-17z" fill="#a9b5df"/>
+      <path d="M-13-19c4 2 8 2 12 0M-9-36c3 2 7 2 10 0M-12-4c5 2 10 2 15 0" fill="none" stroke="#c9d1ee" stroke-width="1.6" stroke-linecap="round"/>
+    </g>
+    <!-- 乙女の像（向かい合う二人）。原点は台座の下端中央 -->
+    <g id="o" fill="#b89a6a">
+      <rect x="-10" y="-5" width="20" height="5" fill="#5d6079"/>
+      <path d="M-8-5c-1-8 0-15 2-19h3c1 5 1 12 0 19z"/><circle cx="-4.5" cy="-26.5" r="2.3"/>
+      <path d="M8-5c1-8 0-15-2-19H3c-1 5-1 12 0 19z"/><circle cx="4.5" cy="-26.5" r="2.3"/>
+      <path d="M-3.500-20L0-18l3.500-2" fill="none" stroke="#b89a6a" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <!-- 八甲田連峰: なだらかな峰が連なる -->
+  <use xlink:href="#range" href="#range" fill="#27316c"/>
+  <g clip-path="url(#rc)" fill="#f3e7cf">
+    <ellipse cx="170" cy="92" rx="62" ry="17"/>
+    <ellipse cx="470" cy="66" rx="70" ry="22"/>
+    <ellipse cx="720" cy="42" rx="84" ry="30"/>
+    <ellipse cx="940" cy="54" rx="72" ry="24"/>
+    <ellipse cx="1230" cy="78" rx="66" ry="18"/>
+  </g>
+
+
+  <!-- 手前の雪原 -->
+  <path d="M0 180v-18c200-10 480-8 720-10 300-2 520 6 720 2v26z" fill="#11173f"/>
+
+  <!-- 十和田湖 -->
+  <path d="M765 161c30-10 100-13 160-11 34 1 56 6 66 11-40 6-190 8-226 0z" fill="#3b52a3"/>
+  <path d="M800 158h60M880 156h70M830 163h90" stroke="#9db0ea" stroke-width="1.2" stroke-linecap="round" opacity=".6"/>
+  <path d="M905 152c8-5 22-5 32-1-9 3-22 4-32 1z" fill="#11173f"/>
+
+  <!-- 湖畔の乙女の像 -->
+  <use xlink:href="#o" href="#o" transform="translate(748 162)"/>
+
+  <!-- 樹氷 -->
+  <use xlink:href="#j" href="#j" transform="translate(120 172) scale(.62)"/>
+  <use xlink:href="#j" href="#j" transform="translate(160 174) scale(.8)"/>
+  <use xlink:href="#j" href="#j" transform="translate(300 170) scale(.55)"/>
+  <use xlink:href="#j" href="#j" transform="translate(452 170) scale(.7)"/>
+  <use xlink:href="#j" href="#j" transform="translate(500 176) scale(1.05)"/>
+  <use xlink:href="#j" href="#j" transform="translate(548 172) scale(-.85 .85)"/>
+  <use xlink:href="#j" href="#j" transform="translate(596 177) scale(1.2)"/>
+  <use xlink:href="#j" href="#j" transform="translate(644 171) scale(.72)"/>
+  <use xlink:href="#j" href="#j" transform="translate(686 174) scale(-.6 .6)"/>
+  <use xlink:href="#j" href="#j" transform="translate(1040 172) scale(.75)"/>
+  <use xlink:href="#j" href="#j" transform="translate(1084 176) scale(-1 1)"/>
+  <use xlink:href="#j" href="#j" transform="translate(1240 172) scale(.66)"/>
+  <use xlink:href="#j" href="#j" transform="translate(1330 174) scale(.85)"/>
 </svg>

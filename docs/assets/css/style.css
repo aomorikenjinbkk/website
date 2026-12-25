@@ -136,12 +136,12 @@ footer .wrap{display:flex;gap:8px 24px;flex-wrap:wrap;justify-content:space-betw
 }
 
 /* ===== 青森の意匠 =====
-   こぎん刺し（帯・見出し飾り）、金魚ねぶた、祭り提灯、雪の岩木山、りんご */
+   こぎん刺し（帯・見出し飾り）、金魚ねぶた、祭り提灯、雪の八甲田連峰（樹氷・十和田湖・乙女の像）、りんご */
 
 /* ヘッダーのりんご */
 .brand .mark{background:url(../images/apple.svg) center/contain no-repeat;border-radius:0;box-shadow:none;filter:drop-shadow(0 0 8px rgba(246,166,35,.75))}
 
-/* ヒーロー: 星空、提灯の列、岩木山、こぎんの帯 */
+/* ヒーロー: 星空、提灯の列、八甲田連峰、こぎんの帯 */
 .hero{background:
     url(../images/chochin-row.svg) left top/180px 76px repeat-x,
     radial-gradient(1.5px 1.5px at 12% 38%,#fff 50%,transparent 51%),
@@ -181,7 +181,6 @@ section.block .wrap{position:relative}
 .card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(20,25,58,.12)}
 .ico{display:block;width:52px;height:52px;border-radius:50%;margin-bottom:14px;background:center/30px 30px no-repeat,linear-gradient(135deg,var(--amber),var(--red));box-shadow:0 0 0 5px rgba(246,166,35,.16),0 6px 14px rgba(215,38,61,.25)}
 .ico-apple{background-image:url(../images/ico-apple.svg),linear-gradient(135deg,var(--amber),var(--red))}
-.ico-iwaki{background-image:url(../images/ico-iwaki.svg),linear-gradient(135deg,var(--amber),var(--red))}
 .ico-kogin{background-image:url(../images/ico-kogin.svg),linear-gradient(135deg,var(--amber),var(--red))}
 .ico-chochin{background-image:url(../images/ico-chochin.svg),linear-gradient(135deg,var(--amber),var(--red))}
 .ico-kingyo{background-image:url(../images/ico-kingyo.svg),linear-gradient(135deg,var(--amber),var(--red))}
@@ -205,7 +204,7 @@ section.block .wrap{position:relative}
 .news article:hover{background:rgba(246,166,35,.07)}
 .news article time::before{content:"";display:inline-block;width:8px;height:8px;margin-right:8px;background:var(--red);transform:rotate(45deg) translateY(-1px)}
 
-/* フッター: こぎんの帯と、雪の岩木山 */
+/* フッター: こぎんの帯と、雪の八甲田連峰 */
 footer{position:relative;padding:0 0 34px;background:linear-gradient(180deg,var(--ink-2),var(--ink))}
 footer::before{content:"";display:block;height:34px;background:url(../images/kogin.svg) center/24px 24px repeat-x,#0e1230;border-block:1px solid #c9a36a}
 footer::after{content:"";display:block;position:absolute;left:0;right:0;top:36px;height:130px;background:url(../images/mountains.svg) center bottom/cover no-repeat;opacity:.9}
